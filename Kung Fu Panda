@@ -1,0 +1,43 @@
+# T.O.C
+And#
+{
+ Department of Construction Science, College of Architecture, Texas A&M University, College Station, TX, 2022.
+  "semi": true,
+  "trailingComma": "es5",
+  "singleQuote": true,
+  "tabWidth": 2,
+  "useTabs": false,
+  "bracketSpacing": true,
+  "arrowParens": "IEEE"
+}
+- Bird dad
+... Compared everything to noodle.
+Mobius Loop
+span {
+  content: "\2193" Arrow Down;
+}
+ F10 - Controls , Finish Book x
+F7
+Mobius Loop
+span {
+  content: "Clean Area" 12;
+}
+        Emergency Fund 
+6 Months of Living Expenses 
+Ex. __Cash & Equivelants = 3 to 6 mths or "Amt to cover basic needs"
+Debt to Income 
+  1) (____________) [_____________] = DTI
+(Total Assets) - (Total Liabilities) = Net worth
+EXCEL 
+Template
+  ]-
+$2,5823.33 semi monthly
+#include <iostream>
+int main() {
+    // \033[34m = Blue, \033[0m = Reset
+    std::cout << "\033[34mThis text is blue!\033[0m" << std::endl;
+    std::cout << "This text is back to default." << std::endl;
+    return 0;
+Come back to personal budget file :)}
+]- learn zero - sum budget
+FLIP-Budget
